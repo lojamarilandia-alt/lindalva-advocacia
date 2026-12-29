@@ -224,4 +224,4 @@ footer .legal{border-top:1px solid rgba(255,255,255,.08);padding-top:16px;max-wi
 .zapbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;background:#25d366;color:#06240f;text-decoration:none;font:500 17px/1 var(--sans);box-shadow:0 16px 34px -10px rgba(0,0,0,.6)}
 @media (min-width:760px){.at .ops{grid-template-columns:1fr 1fr}.at .steps.tres{grid-template-columns:repeat(3,1fr)}.zapbar{left:auto;right:20px;bottom:20px;padding:0 26px}}
 
-.faixa{line-height:0;border-block:1px solid rgba(197,160,89,.28);background:#0A1128;overflow:hidden}.faixa img{display:block;width:100%;height:clamp(120px,12.5vw,240px);object-fit:cover}
+.op small{display:block;margin-top:5px;font:300 14.5px/1.45 var(--sans);color:#b5bdd3}
