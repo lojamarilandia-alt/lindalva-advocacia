@@ -225,3 +225,4 @@ footer .legal{border-top:1px solid rgba(255,255,255,.08);padding-top:16px;max-wi
 @media (min-width:760px){.at .ops{grid-template-columns:1fr 1fr}.at .steps.tres{grid-template-columns:repeat(3,1fr)}.zapbar{left:auto;right:20px;bottom:20px;padding:0 26px}}
 
 .op small{display:block;margin-top:5px;font:300 14.5px/1.45 var(--sans);color:#b5bdd3}
+.s .mais{margin-top:12px}.s:has(.ir){display:flex;flex-direction:column}.s .ir{display:grid;margin-top:auto;padding-top:18px}.s .ir a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.1);color:#e6e9f2;text-decoration:none;font-size:15.5px}.s .ir a::after{content:"→";color:var(--gold)}.s .ir a:hover{color:var(--gold-2)}
