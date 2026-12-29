@@ -25,7 +25,7 @@
   /* cliques no WhatsApp (botões, cards, triagem e botão flutuante) */
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
-    if(!a||a.href.indexOf('wa.me/')<0)return;
+    if(!a||a.hasAttribute('data-dev')||a.href.indexOf('wa.me/')<0)return;
     var sec=a.closest('section,header,footer');
     track('whatsapp_click',{link_location:a.classList.contains('fab')?'botao_flutuante':(sec?(sec.id||sec.tagName.toLowerCase()):'pagina'),page_path:location.pathname});
   },true);
