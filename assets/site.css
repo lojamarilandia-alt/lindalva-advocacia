@@ -226,3 +226,5 @@ footer .legal{border-top:1px solid rgba(255,255,255,.08);padding-top:16px;max-wi
 
 .op small{display:block;margin-top:5px;font:300 14.5px/1.45 var(--sans);color:#b5bdd3}
 .s .mais{margin-top:12px}.s:has(.ir){display:flex;flex-direction:column}.s .ir{display:grid;margin-top:auto;padding-top:18px}.s .ir a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.1);color:#e6e9f2;text-decoration:none;font-size:15.5px}.s .ir a::after{content:"→";color:var(--gold)}.s .ir a:hover{color:var(--gold-2)}
+.cft{margin:34px 0 0}.cft img{display:block;width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;border-radius:26px;border:1px solid rgba(197,160,89,.35)}.cft figcaption{margin-top:12px;font-size:13px;line-height:1.5;color:#8791ab}.cft figcaption a{color:inherit;text-decoration:underline;text-decoration-color:rgba(197,160,89,.5);text-underline-offset:3px}
+@media (min-width:900px){.ph.com .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center}.ph.com h1{font-size:clamp(44px,5.4vw,74px)}.cft{margin:0}.cft img{aspect-ratio:1/1}}
